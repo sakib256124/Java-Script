@@ -170,3 +170,7 @@ let practiceHeading = document.createElement("h2");
 practiceHeading.innerText = "Friendly Neighbourhood Spider-Man";
 document.body.prepend(practiceHeading);
 // Result on page: body er ekdom top e new h2 add hobe.
+let links = document.querySelectorAll('.box a');
+for(let i =0;i<links.length;i++){
+    links[i].style.color = "red";
+}

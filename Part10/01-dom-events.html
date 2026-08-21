@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DOM Events</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <a href="main.html">Back to Part 10</a>
+      <h1>01. DOM Events</h1>
+
+      <section class="card">
+        <h2>Inline Event</h2>
+        <button onclick="console.log('Inline button clicked')">Inline Click</button>
+        <!-- Output: prints "Inline button clicked" in the browser console. -->
+      </section>
+
+      <section class="card">
+        <h2>Property Event</h2>
+        <button id="propertyBtn">Property Click</button>
+        <p id="propertyOutput" class="output-box">Waiting for click...</p>
+      </section>
+
+      <section class="card">
+        <h2>Common DOM Events</h2>
+        <div class="button-row">
+          <button id="clickBtn">click</button>
+          <button id="dblClickBtn">dblclick</button>
+          <button id="changeColorBtn">Change Page Color</button>
+        </div>
+        <p id="domOutput" class="output-box">Try the buttons.</p>
+      </section>
+    </main>
+    <script src="01-dom-events.js"></script>
+  </body>
+</html>

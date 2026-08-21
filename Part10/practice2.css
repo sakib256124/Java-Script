@@ -1,0 +1,11 @@
+body{
+    align-items: center;
+    text-align: center;
+}
+.box{
+    height: 200px;
+    width: 200px;
+    background-color: pink;
+    align-items: center;
+    margin: auto;
+}

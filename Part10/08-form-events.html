@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form Events</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <a href="main.html">Back to Part 10</a>
+      <h1>08. Form Events</h1>
+
+      <section class="card">
+        <h2>Submit, Input, Change, Focus, Blur</h2>
+        <form id="messageForm">
+          <label for="nameInput">Name</label>
+          <input id="nameInput" name="name" type="text" placeholder="Your name" />
+
+          <label for="topicSelect">Topic</label>
+          <select id="topicSelect" name="topic">
+            <option value="DOM">DOM</option>
+            <option value="Events">Events</option>
+            <option value="Forms">Forms</option>
+          </select>
+
+          <label for="messageInput">Message</label>
+          <textarea id="messageInput" name="message" rows="4" placeholder="Write message"></textarea>
+
+          <button type="submit">Submit</button>
+        </form>
+        <p id="formOutput" class="output-box">Form event output...</p>
+      </section>
+    </main>
+    <script src="08-form-events.js"></script>
+  </body>
+</html>

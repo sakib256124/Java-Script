@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Event Listeners for Elements</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <a href="main.html">Back to Part 10</a>
+      <h1>05. Event Listeners for Elements</h1>
+
+      <section class="card">
+        <h2>Same Listener on Many Buttons</h2>
+        <div class="button-row">
+          <button class="choiceBtn">HTML</button>
+          <button class="choiceBtn">CSS</button>
+          <button class="choiceBtn">JavaScript</button>
+        </div>
+        <p id="choiceOutput" class="output-box">Choose a topic.</p>
+      </section>
+
+      <section class="card">
+        <h2>Event Delegation</h2>
+        <ul id="taskList">
+          <li>Read event topic</li>
+          <li>Practice in console</li>
+          <li>Build a mini project</li>
+        </ul>
+        <button id="addTaskBtn">Add Task</button>
+        <p id="taskOutput" class="output-box">Click any list item.</p>
+      </section>
+    </main>
+    <script src="05-event-listeners-elements.js"></script>
+  </body>
+</html>

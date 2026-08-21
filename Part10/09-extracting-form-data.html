@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Extracting Form Data</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <a href="main.html">Back to Part 10</a>
+      <h1>09. Extracting Form Data</h1>
+
+      <section class="card">
+        <h2>Login Form</h2>
+        <form id="loginForm">
+          <label for="username">Username</label>
+          <input id="username" name="username" type="text" placeholder="username" />
+
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" placeholder="password" />
+
+          <label>
+            <input id="remember" name="remember" type="checkbox" value="yes" />
+            Remember me
+          </label>
+
+          <button type="submit">Login</button>
+        </form>
+        <pre id="dataOutput" class="output-box">Form data output...</pre>
+      </section>
+    </main>
+    <script src="09-extracting-form-data.js"></script>
+  </body>
+</html>
